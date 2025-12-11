@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Proyecto de la Semana 3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Título Principal del Proyecto Web Semántico</h1>
+        <p>Demostración de Etiquetas Semánticas y Estructura Profesional en HTML5.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#contenido">Contenido</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="contenido">
+            <h2>Principios de la Estructura Web</h2>
+            <p>Usar etiquetas semánticas hace nuestro código más **accesible** y <em>entendible</em> para los motores de búsqueda.</p>
+            
+            <p>Puedes aprender más sobre el uso de HTML semántico en sitios especializados como: 
+                <a href="https://developer.mozilla.org/es/docs/Web/HTML" target="_blank">MDN Web Docs (Abre en nueva pestaña)</a>
+            </p>
+
+            <h3>Puntos Clave de HTML5 (Lista Ordenada)</h3>
+            <ol>
+                <li>Uso de la etiqueta $\texttt{<!DOCTYPE html>}$.</li>
+                <li>Estructura con $\texttt{<head>}$ y $\texttt{<body>}$.</li>
+                <li>Implementación de etiquetas semánticas como $\texttt{<main>}$.</li>
+            </ol>
+        </section>
+
+        <article id="multimedia">
+            <h2>Recursos Multimedia Integrados</h2>
+            
+            <h3>Imagen de Ejemplo</h3>
+            <img src="assets/img/imagen1.jpg" alt="Ejemplo de código o diseño web." width="300">
+
+            <h3>Video de Ejemplo</h3>
+            <video controls width="400">
+                <source src="assets/video/video1.mp4" type="video/mp4">
+                Tu navegador no soporta el elemento video.
+            </video>
+        </article>
+
+        <section>
+            <h2>Tabla de Elementos Requeridos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Categoría</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Estructura Semántica</td>
+                        <td>Completado (7 etiquetas)</td>
+                    </tr>
+                    <tr>
+                        <td>Multimedia</td>
+                        <td>Completado (Imagen y Video)</td>
+                    </tr>
+                    <tr>
+                        <td>Listas</td>
+                        <td>Completado (OL y UL)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+            <form>
+                <div>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                <div>
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+                <button type="submit">Enviar Solicitud</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mi Proyecto Web Semántico. Creado para la Tarea de la Semana 3.</p>
+    </footer>
+</body>
+</html>

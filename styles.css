@@ -1,0 +1,157 @@
+/* 4. Estilo con CSS: Colores y Estilos Generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f4f8; /* Color de fondo personalizado: Azul claro */
+    color: #333;
+}
+
+/* Estilo para el header y nav */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav {
+    background-color: #343a40;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 4. Estilos a los encabezados y párrafos */
+h1 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #28a745; /* Color personalizado para H2: Verde */
+    border-bottom: 2px solid #28a745;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #ffc107; /* Color personalizado para H3: Amarillo/Oro */
+    margin-top: 20px;
+}
+
+strong {
+    color: #dc3545; /* Estilo para texto fuerte: Rojo oscuro */
+    font-weight: 700;
+}
+
+em {
+    font-style: italic;
+    color: #0056b3; /* Estilo para texto enfatizado: Azul oscuro */
+}
+
+/* Estilo para el contenido principal */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para imágenes y videos */
+img, video {
+    display: block;
+    margin: 10px 0;
+    max-width: 100%;
+    height: auto;
+}
+
+/* 4. Bordes o estilos a la tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #dee2e6; /* Borde a la tabla */
+    padding: 10px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #007bff;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa; /* Color de fila alterno */
+}
+
+/* 4. Bordes o estilos al formulario */
+form {
+    background-color: #e9ecef;
+    padding: 25px;
+    border: 3px dashed #6c757d; /* Borde al formulario: Estilo punteado */
+    border-radius: 8px;
+    margin: 30px 0;
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input[type="text"],
+form input[type="email"] {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+}
+
+form button {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #c82333;
+}
+
+/* Estilo para el pie de página */
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 20px;
+}
